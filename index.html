@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Captura - Vanttico</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #111;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header img.logo {
+      max-width: 160px;
+      margin: 20px auto;
+      display: block;
+    }
+
+    h1, h2, h3 {
+      text-transform: uppercase; 
+    }
+
+    .boton-compra, .boton-guia {
+      display: inline-block;
+      background: #28a745;
+      color: #fff;
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.3s ease;
+      margin-top: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    }
+
+    .boton-compra:hover, .boton-guia:hover {
+      background: #1e7e34;
+    }
+
+    .faq {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      margin: 40px auto;
+      max-width: 800px;
+    }
+
+    .faq-item {
+      background: rgba(255, 255, 255, 0.92);
+      padding: 20px;
+      border-radius: 12px;
+      color: #111;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      text-align: left;
+      transition: transform 0.2s ease-in-out;
+    }
+
+    .faq-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .faq-item h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+      color: #0f172a;
+    }
+
+    .faq-item p, 
+    .faq-item ul {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #1e293b;
+    }
+
+    .faq-item ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .faq-item ul li {
+      margin-bottom: 0.5rem;
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .faq-item ul li::before {
+      content: "✔";
+      color: #28a745;
+      position: absolute;
+      left: 0;
+    }
+
+    /* Sección guía gratuita */
+    .guia-presentacion {
+      max-width: 900px;
+      margin: 50px auto;
+      text-align: center;
+    }
+
+    .guia-presentacion h2 {
+      font-size: 26px;
+      color: #0f172a;
+      margin-bottom: 15px;
+    }
+
+    .guia-presentacion p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .guia {
+      margin-top: 2rem;
+      text-align: left;
+      padding: 1.5rem;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .formulario {
+      display: flex;
+      flex-direction: column;
+      max-width: 400px;
+      margin: 1rem auto 0 auto;
+    }
+
+    .formulario input, .formulario button {
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    .formulario button {
+      background-color: #ffcc00;
+      color: #111;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      transition: background 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .formulario button:hover {
+      background-color: #e6b800;
+    }
+
+    /* Producto Hotmart */
+    .producto-demo {
+      max-width: 900px;
+      margin: 60px auto;
+      text-align: center;
+    }
+
+    .producto-demo h2 {
+      font-size: 26px;
+      margin-bottom: 15px;
+      color: #0f172a;
+    }
+
+    .producto-demo p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding: 1rem;
+      background: #f4f4f4;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo-vanttico.png" alt="Logo Vanttico" class="logo">
+    <h1>Descubre 5 Formas Reales de Ganar Dinero Online</h1>
+    <p class="subtitulo">Un paso a paso probado para iniciar en el mundo digital, sin experiencia previa ni grandes inversiones.</p>
+  </header>
+
+  <main>
+    <!-- Producto Hotmart -->
+    <section class="producto-demo">
+      <h2>🔥 5 FORMAS DE GANAR DINERO ONLINE SIN INVERSIÓN</h2>
+      <p>Imagina poder generar ingresos desde casa, solo con tu celular y conexión a internet.  
+      Con este curso aprenderás estrategias probadas que ya están ayudando a cientos de personas a construir su libertad financiera.  
+      <br><br>
+      <strong>✅ No necesitas experiencia  
+      ✅ No necesitas inversión inicial  
+      ✅ Resultados desde las primeras semanas</strong></p>
+      <a href="https://go.hotmart.com/N100312016F?dp=1" target="_blank" class="boton-compra">QUIERO EL CURSO AHORA</a>
+    </section>
+
+    <!-- Sección de problemas y soluciones -->
+    <section class="faq">
+      <div class="faq-item">
+        <h3>¿DE QUÉ TRATA EL PRODUCTO?</h3>
+        <p>Es una guía práctica que te muestra cómo generar ingresos en internet aplicando estrategias probadas de marketing de afiliados.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>¿QUÉ PROBLEMA RESUELVE?</h3>
+        <p>Ayuda a las personas que desean iniciar en el mundo digital pero no saben por dónde empezar ni tienen experiencia técnica.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>BENEFICIOS PRINCIPALES</h3>
+        <ul>
+          <li>Acceso a estrategias claras y fáciles de aplicar.</li>
+          <li>Diseñado para principiantes sin experiencia.</li>
+          <li>No necesitas grandes inversiones iniciales.</li>
+          <li>Aplica métodos probados por expertos reales.</li>
+          <li>Empieza a generar tus primeros ingresos online rápidamente.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Guía gratuita presentación -->
+    <section class="guia-presentacion">
+      <h2>📘 OBTÉN TU GUÍA GRATUITA</h2>
+      <p>Antes de invertir en nada, descarga nuestra <strong>Guía Rápida para Afiliados</strong>.  
+      Allí descubrirás:  
+      <br><br>
+      🔑 Qué es el marketing de afiliados y cómo empezar sin experiencia. <br>
+      🚀 Paso a paso para elegir tu primer producto ganador. <br>
+      📲 Estrategias para crear contenido y atraer ventas desde redes sociales. <br>
+      💡 Consejos prácticos para tener resultados más rápido.  
+      </p>
+    </section>
+
+    <!-- Formulario -->
+    <section class="guia">
+      <h2>RECIBE TU GUÍA EN EL CORREO</h2>
+      <form id="leadForm" action="https://formspree.io/f/mrblpdrd" method="POST" class="formulario">
+        <input type="text" name="name" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu correo" required>
+        <button type="submit">Recibir mi guía gratuita</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Vanttico - Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
